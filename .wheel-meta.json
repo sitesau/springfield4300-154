@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1155,
+  "structure": "umbrella",
+  "slug": "springfield4300-154",
+  "project": "greater-springfield-businesses-005f7dcff4860f32ea9e3036a2e778f3",
+  "parent_t1_ref": "springfield4300-015",
+  "node_role": "buffer",
+  "money_target": "springfield4300.com.au",
+  "primary_kw": "greater springfield businesses",
+  "intended_url": "https://sitesau.github.io/springfield4300-154/",
+  "tier": "T2",
+  "writeback_nonce": "a61897a8a9f42194",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/greater-springfield-businesses-015/",
+      "anchor": "more on greater springfield businesses",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
